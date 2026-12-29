@@ -1,0 +1,121 @@
+\documentclass[final]{beamer}
+\usepackage[size=a1,orientation=landscape,scale=1.5]{beamerposter}
+\usepackage{graphicx,tikz,booktabs,tabularx}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\definecolor{navy}{HTML}{172A46}
+\definecolor{teal}{HTML}{087F8C}
+\definecolor{gold}{HTML}{E9B44C}
+\definecolor{pale}{HTML}{EDF4F6}
+\setbeamercolor{background canvas}{bg=white}
+\setbeamercolor{block title}{fg=white,bg=teal}
+\setbeamercolor{block body}{fg=navy,bg=pale}
+\setbeamerfont{block title}{size=\Large,series=\bfseries}
+\setbeamerfont{block body}{size=\large}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{block begin}{\vskip.5ex\begin{beamercolorbox}[wd=\linewidth,sep=1.1ex]{block title}\usebeamerfont{block title}\insertblocktitle\end{beamercolorbox}\begin{beamercolorbox}[wd=\linewidth,sep=1.4ex]{block body}\usebeamerfont{block body}}
+\setbeamertemplate{block end}{\end{beamercolorbox}\vskip.7ex}
+% Replace the example text and diagrams with your own game material.
+\newcommand{\gametitle}{Grid Quest}
+\newcommand{\tagline}{Plan your route. Reach the goal.}
+\newcommand{\team}{Team 07: A. Student (001) \quad B. Student (002) \quad C. Student (003)}
+\newcommand{\eventname}{Winter School: Creative Micro-Game Development Using C}
+% To use your own image, upload it beside this file and replace a figure with:
+% \includegraphics[width=\linewidth]{your-image.png}
+\begin{document}
+\begin{frame}[t]
+\begin{beamercolorbox}[wd=\paperwidth,sep=1.2cm,center]{normal text}
+{\color{teal}\Large\bfseries \eventname}\\[.3cm]
+{\color{navy}\Huge\bfseries \gametitle}\\[.2cm]
+{\color{teal}\LARGE \tagline}\\[.3cm]
+{\color{navy}\large \team}
+\end{beamercolorbox}
+\vspace{.3cm}
+\begin{columns}[t,totalwidth=.96\paperwidth]
+\begin{column}{.315\textwidth}
+\begin{block}{1. Problem and motivation}
+Grid Quest is a short puzzle game about planning a route through a grid. The player must reach the goal while managing a limited number of moves. This example text can be replaced with the inspiration behind your game.
+\end{block}
+\begin{block}{2. Objective}
+Reach the goal before the move counter reaches zero. Collect a bonus token along the way to earn extra points.
+\end{block}
+\begin{block}{3. Rules and mechanics}
+\begin{itemize}
+\item Move one cell at a time using the direction keys.
+\item Avoid blocked cells.
+\item Each move consumes one unit of energy.
+\item Collecting a token adds five points.
+\item Reach the goal to finish the round.
+\end{itemize}
+\end{block}
+\begin{block}{Sample game screenshot}
+\centering
+\includegraphics[width=.94\linewidth]{sample-game.png}\\[.2cm]
+{\small Illustrative screenshot; replace with your own game.}
+\end{block}
+\end{column}
+\begin{column}{.315\textwidth}
+\begin{block}{4. Sample game state}
+\centering
+% Illustrative game board; replace with a screenshot of your game.
+\begin{tikzpicture}[scale=1.35]
+\foreach \x in {0,...,4} \foreach \y in {0,...,4} {\draw[fill=white,draw=navy!50] (\x,\y) rectangle ++(1,1);}
+\foreach \x/\y in {1/1,1/2,3/2,3/3} {\fill[navy!70] (\x,\y) rectangle ++(1,1);}
+\node[fill=teal,text=white,rounded corners] at (.5,.5) {S};
+\node[fill=gold,rounded corners] at (4.5,4.5) {G};
+\node[fill=gold,circle] at (2.5,3.5) {+};
+\draw[very thick,teal,-{Stealth}] (.5,.5)--(.5,3.5)--(2.5,3.5)--(2.5,4.5)--(4.5,4.5);
+\end{tikzpicture}\\[.4cm]
+{\small S: Start \quad G: Goal \quad +: Bonus \quad Dark: Blocked}
+\end{block}
+\begin{block}{5. Gameplay flow}
+\centering
+\begin{tikzpicture}[node distance=.65cm, every node/.style={draw=teal,rounded corners,fill=white,align=center,minimum width=5cm,minimum height=.85cm}, >=Stealth]
+\node (a) {Start / instructions};
+\node[below=of a] (b) {Read player input};
+\node[below=of b] (c) {Validate and update state};
+\node[below=of c] (d) {Check goal / energy};
+\node[below=of d] (e) {Continue or show result};
+\draw[->,thick] (a)--(b); \draw[->,thick] (b)--(c); \draw[->,thick] (c)--(d); \draw[->,thick] (d)--(e);
+\end{tikzpicture}
+\end{block}
+\end{column}
+\begin{column}{.315\textwidth}
+\begin{block}{6. Innovation and features}
+\begin{itemize}
+\item Limited-energy route planning.
+\item Optional bonus tokens create a scoring trade-off.
+\item Multiple levels with different obstacle patterns.
+\end{itemize}
+\end{block}
+\begin{block}{7. Technical implementation}
+\begin{itemize}
+\item \textbf{Data structures:} 2D arrays and a game-state structure.
+\item \textbf{Algorithms:} Move validation, collision detection and goal checking.
+\item \textbf{C concepts:} Functions, loops, conditionals and file handling.
+\end{itemize}
+\end{block}
+\begin{block}{8. Difficulty assessment}
+\begin{tabularx}{.94\linewidth}{lXX}\toprule
+Level & Grid & Obstacles\\ \midrule
+Easy & $5\times5$ & 4\\
+Medium & $7\times7$ & 9\\
+Hard & $9\times9$ & 16\\ \bottomrule
+\end{tabularx}\\[.3cm]
+Difficulty is adjusted through grid size, obstacles and the move budget. Validate these illustrative levels through playtesting.
+\end{block}
+\begin{block}{9. Repository and demonstration}
+\centering
+\begin{tikzpicture}
+\draw[thick,dashed,teal] (0,0) rectangle (3,3);
+\node[align=center] at (1.5,1.5) {Insert\\QR code};
+\end{tikzpicture}\\
+{\small Replace with your GitHub repository QR code or link.}
+\end{block}
+\end{column}
+\end{columns}
+\vfill
+\begin{beamercolorbox}[wd=\paperwidth,sep=.4cm,center]{block title}
+\large Department of Computer Science and Engineering \quad | \quad Game Demonstration Event
+\end{beamercolorbox}
+\end{frame}
+\end{document}
