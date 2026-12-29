@@ -228,7 +228,7 @@ The final evaluation will include both peer evaluation and faculty assessment. T
 - Individual contributions.
 - Responses during the technical Q/A.
 
-** Note: Any team member may be asked to explain any part of the implementation. **
+**Note: Any team member may be asked to explain any part of the implementation.**
 
 ### 13. Awards and Recognition
 
