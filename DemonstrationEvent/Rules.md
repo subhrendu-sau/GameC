@@ -216,26 +216,7 @@ Each team must submit the following:
 
 ### 11. Final Evaluation
 
-The final evaluation may include both peer evaluation and faculty assessment.
-
-#### Peer evaluation
-
-The peer evaluation score will be calculated as the average of the valid marks received from the assigned evaluators.
-
-\[
-\text{Peer Score}=
-\frac{\displaystyle\sum_{i=1}^{n}M_i}{n}
-\]
-
-where:
-
-- \(M_i\) is the score awarded by the \(i\)-th evaluator.
-- \(n\) is the number of valid evaluations received by the team.
-
-#### Faculty evaluation
-
-Faculty assessment may consider:
-
+The final evaluation will include both peer evaluation and faculty assessment. The key features which will be evaluated during the demonstration is as follows.
 - Originality of the game.
 - Quality of game design.
 - Correctness of implementation.
@@ -245,37 +226,13 @@ Faculty assessment may consider:
 - Testing and debugging.
 - GitHub collaboration.
 - Individual contributions.
-- Responses during the technical viva.
+- Responses during the technical Q/A.
 
-The final evaluation weightage will be announced before the commencement of the event.
-
-### 12. Technical Viva
-
-During the faculty evaluation, team members may be asked questions related to:
-
-- Game design and mechanics.
-- Game state representation.
-- Algorithms and data structures.
-- Functions and modular programming.
-- Arrays, structures, and pointers.
-- Game difficulty assessment.
-- Testing and debugging.
-- GitHub collaboration.
-- Individual contributions.
-
-Any team member may be asked to explain any part of the implementation.
+** Note: Any team member may be asked to explain any part of the implementation. **
 
 ### 13. Awards and Recognition
 
-Subject to the final evaluation arrangement, the following awards may be considered:
-
-- Best Micro-Game.
-- Most Innovative Game.
-- Best Game Mechanics.
-- Best Technical Implementation.
-- Best Poster Presentation.
-- Best Demonstration.
-- People's Choice Award.
+Subject to the final evaluation arrangement, there will be awards for best demonstration and creative idea:
 
 ### 14. General Instructions
 
