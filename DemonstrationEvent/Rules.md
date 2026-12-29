@@ -32,6 +32,8 @@ The team must:
 ### 3. Poster Requirements
 
 Each team must prepare and display an **A1-size poster** presenting its game.
+A sample poster has been provided for your perusal.
+[​https://www.overleaf.com/project/6b332edb286293f5d5a69e25/share#1ff70512526896ff59fa2dda2bd1a673725f085b63a07ab1]
 
 #### Poster specifications
 
